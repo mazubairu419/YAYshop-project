@@ -1,0 +1,86 @@
+.back-link {
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+
+.back-link:hover {
+  color: var(--color-primary);
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.detail-image {
+  aspect-ratio: 1;
+  background: #f1f5f9;
+  border-radius: var(--radius);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--color-border);
+}
+
+.detail-image .image-placeholder {
+  color: var(--color-text-muted);
+}
+
+.detail-info h1 {
+  margin: 0 0 0.5rem;
+  font-size: 1.75rem;
+}
+
+.detail-info .price {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin: 0 0 1.25rem;
+}
+
+.detail-info .description {
+  color: var(--color-text-muted);
+  margin: 0 0 1rem;
+  line-height: 1.6;
+}
+
+.detail-info .category {
+  display: inline-block;
+  font-size: 0.8rem;
+  color: var(--color-primary);
+  background: #eff6ff;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  margin: 0 0 1rem;
+}
+
+.detail-info .stock {
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+  margin: 0 0 1.5rem;
+}
+
+.status-message {
+  color: var(--color-text-muted);
+  margin-top: 1rem;
+}
+
+.status-message.error {
+  color: var(--color-danger);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .detail-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
